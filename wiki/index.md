@@ -2,7 +2,7 @@
 type: index
 status: active
 created: 2026-06-14
-updated: 2026-11-05
+updated: 2026-11-28
 tags:
   - index
   - robotics
@@ -26,6 +26,9 @@ sources: []
 운영 규칙 전체는 vault 루트의 `AGENTS.md`에 있다. Claude Code는 `CLAUDE.md`가 이를 import한다.
 
 ## Sources
+
+- [[2026-11-24 - RoboARC Source]]
+- [[2026-11-24 - FOCI Source]]
 
 - [[2026-11-03 - PolicyIK Source]] - v1 원본·공식 코드·실물 계측과 검증 범위.
 - [[2026-10-09 - AlphaNIST Source]] - 공식 v1 PDF, 주석 검사, simulation 결과와 공개 범위.
@@ -57,6 +60,9 @@ sources: []
 - [[2026-08-26 - Fast Generative Grasping via Lie Group-Constrained MeanFlow]]
 
 ## Papers
+
+- [[2026 - RoboARC Physical Puzzles for Robotic Manipulation under Spatial Constraints]] - 공간 제약 조작 평가.
+- [[2026 - FOCI Trajectory Optimization on Gaussian Splats for Gaussian Robots]] - Gaussian 중첩 기반 충돌 비용.
 
 - [[2026 - PolicyIK High-Precision Inverse Kinematics for Robot Arms with Reinforcement Learning]] - 누적 reference·정밀 오차·dwell reward로 학습하는 팔 pose 제어.
 - [[2026 - AlphaNIST Emergent Assembly Skills from Binary Task Rewards]] - diverse resets·SGS·PPO로 학습한 다중 과제 조립과 binary reward의 조건.
