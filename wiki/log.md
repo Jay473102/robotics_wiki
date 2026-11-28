@@ -2,7 +2,7 @@
 type: log
 status: active
 created: 2026-06-14
-updated: 2026-11-05
+updated: 2026-11-28
 tags:
   - log
 sources: []
@@ -11,6 +11,12 @@ sources: []
 # Wiki Log
 
 append-only 운영 로그다. 최신 항목이 위에 온다. 형식은 `AGENTS.md`의 Logging Format을 따른다.
+
+## [2026-11-28] ingest | RoboARC and FOCI
+
+- Input: 11월 27일 브리핑 1, 3번.
+- Changed: source notes 2개, paper notes 2개, index.
+- Notes: 전문 및 재현 검증 미완료; draft/partial. 적용 아이디어는 추론으로 구분.
 
 ## [2026-09-01] ingest | GraspMF Lie group MeanFlow grasping
 
