@@ -2,7 +2,7 @@
 type: log
 status: active
 created: 2026-06-14
-updated: 2026-11-28
+updated: 2026-12-06
 tags:
   - log
 sources: []
@@ -12,11 +12,23 @@ sources: []
 
 append-only 운영 로그다. 최신 항목이 위에 온다. 형식은 `AGENTS.md`의 Logging Format을 따른다.
 
+## [2026-12-06] maintenance | Vault Git 충돌 복구
+
+- Input: 로컬 `main`의 GraspMF 경로 변경 커밋과 `origin/main`의 후속 위키 갱신에서 생긴 충돌.
+- Changed: 위키 페이지 다섯 곳의 충돌을 해소하고 GraspMF와 GraspGraphNet 출처 및 양쪽 로그를 보존했다.
+- Notes: 원격의 후속 커밋을 로컬 `main`의 기준으로 삼고, GraspMF 경로 관련 변경은 다음 커밋에 반영할 수 있도록 스테이징했다. 복구 전 커밋과 스테이징 상태는 로컬 복구 참조에 남겼다.
+
 ## [2026-11-28] ingest | RoboARC and FOCI
 
 - Input: 11월 27일 브리핑 1, 3번.
 - Changed: source notes 2개, paper notes 2개, index.
 - Notes: 전문 및 재현 검증 미완료; draft/partial. 적용 아이디어는 추론으로 구분.
+
+## [2026-09-01] maintenance | GraspMF raw PDF 명명 규칙 적용
+
+- Input: 사용자 승인에 따른 `raw/papers/2608.26076v1.pdf` 이름 변경 요청.
+- Changed: `git mv`로 `raw/papers/2026 - Fast Generative Grasping via Lie Group-Constrained MeanFlow.pdf`로 이름을 바꿨다. 이 경로를 참조하던 7개 페이지(source note, paper, GraspMF method, Flow Matching, MeanFlow, Generative Grasp Synthesis, ACRONYM)의 `sources`와 source note 본문 경로를 갱신했다.
+- Notes: 아래 2026-09-01 ingest 항목의 Input 경로는 append-only 원칙에 따라 당시 파일명 그대로 둔다.
 
 ## [2026-09-01] ingest | GraspMF Lie group MeanFlow grasping
 

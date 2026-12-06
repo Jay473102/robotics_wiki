@@ -2,13 +2,13 @@
 type: concept
 status: draft
 created: 2026-09-01
-updated: 2026-11-02
+updated: 2026-12-06
 tags:
   - flow-matching
   - generative-models
   - amortized-optimization
 sources:
-  - raw/papers/2608.26076v1.pdf
+  - raw/papers/2026 - Fast Generative Grasping via Lie Group-Constrained MeanFlow.pdf
   - raw/papers/2026 - GraspGraphNet Graph-Structured Multi-Embodiment Dexterous Grasp Generation.pdf
   - https://arxiv.org/abs/2505.13447
 ---

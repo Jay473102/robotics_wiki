@@ -9,7 +9,7 @@ tags:
   - generative-models
   - manipulation
 sources:
-  - raw/papers/2608.26076v1.pdf
+  - raw/papers/2026 - Fast Generative Grasping via Lie Group-Constrained MeanFlow.pdf
   - https://arxiv.org/abs/2608.26076
 title: Fast Generative Grasping via Lie Group-Constrained MeanFlow
 authors: S. Talha Bukhari, Yi Wei, Ruiqi Ni, Zachary Kingston, Aniket Bera

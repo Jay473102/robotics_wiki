@@ -9,20 +9,20 @@ tags:
   - flow-matching
   - generative-models
 sources:
-  - raw/papers/2608.26076v1.pdf
+  - raw/papers/2026 - Fast Generative Grasping via Lie Group-Constrained MeanFlow.pdf
 ---
 
 # Fast Generative Grasping via Lie Group-Constrained MeanFlow (GraspMF)
 
 ## Source
 
-- Raw file: `raw/papers/2608.26076v1.pdf` (arXiv:2608.26076v1 [cs.RO], 2026-08-26)
+- Raw file: `raw/papers/2026 - Fast Generative Grasping via Lie Group-Constrained MeanFlow.pdf` (arXiv:2608.26076v1 [cs.RO], 2026-08-26)
 - Type: 논문 (arXiv preprint, IEEE journal 양식 12쪽)
 - Date: 2026-08-26 (v1)
 - Authors: S. Talha Bukhari, Yi Wei, Ruiqi Ni, Zachary Kingston, Aniket Bera (Purdue University)
 - Evidence tier: A (논문 본문)
 
-파일명이 arXiv ID 그대로다. 명명 규칙에 맞추려면 papers 디렉터리 안에서 `2026 - Fast Generative Grasping via Lie Group-Constrained MeanFlow.pdf`로 바꿔야 하지만 `raw/`는 읽기 전용이므로 사용자 승인 대기.
+2026-09-01 사용자 승인으로 원 파일 `2608.26076v1.pdf`를 `2026 - Fast Generative Grasping via Lie Group-Constrained MeanFlow.pdf`로 이름 변경 완료.
 
 ## TL;DR
 
